@@ -1,1 +1,0 @@
-"# glynac-backend-engineer-test" 
